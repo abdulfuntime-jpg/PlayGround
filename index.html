@@ -18,8 +18,8 @@
     <section class="game-layout">
       <aside class="side-panel left-panel">
         <div class="panel-kicker">YOUR SOUL</div>
-        <div class="portrait-frame"><div class="portrait"><span class="portrait-mask">◢</span><span class="portrait-eye"></span><span class="portrait-scar"></span></div><span class="rank-tag">UNRANKED</span></div>
-        <h1>THE LOST<br><em>SHINIGAMI</em></h1>
+        <div class="portrait-frame"><div class="portrait" id="avatarPortrait"><span class="portrait-mask" id="portraitMask">◢</span><span class="portrait-eye"></span><span class="portrait-scar"></span></div><span class="rank-tag">UNRANKED</span></div>
+        <h1 id="avatarTitle"><span id="avatarNameLabel">THE LOST</span><br><em>SHINIGAMI</em></h1>
         <div class="stat-row"><span>VITALITY</span><b id="hpText">100 / 100</b></div><div class="meter hp-meter"><i id="hpBar"></i></div>
         <div class="stat-row"><span>REIATSU</span><b id="xpText">0 / 100</b></div><div class="meter xp-meter"><i id="xpBar"></i></div>
         <div class="form-card" id="formCard"><div class="form-icon">◈</div><div><small>CURRENT FORM</small><strong id="formName">Unawakened</strong></div><span class="form-dot"></span></div>
@@ -27,6 +27,17 @@
         <div class="evolution-track"><span class="track-node active"></span><span class="track-line"></span><span class="track-node" id="adjuchaNode"></span><span class="track-line"></span><span class="track-node" id="vastNode"></span></div>
         <div class="track-captions"><span>HOLLOW</span><span>ADJUCHAS</span><span>VASTO LORDE</span></div>
         <div class="side-note"><span class="note-star">✦</span><span>Every soul consumed<br>brings you closer to <b>rebirth.</b></span></div>
+        <section class="avatar-customizer" aria-labelledby="avatarHeading">
+          <div class="customizer-heading"><span id="avatarHeading">YOUR AVATAR</span><span>✦ EDIT</span></div>
+          <label for="avatarName">SOUL NAME</label>
+          <input id="avatarName" maxlength="14" autocomplete="nickname" placeholder="Lost Shinigami" />
+          <div class="avatar-options">
+            <label>REIATSU COLOR<select id="avatarColor"><option value="crimson">Crimson</option><option value="azure">Azure</option><option value="jade">Jade</option><option value="violet">Violet</option></select></label>
+            <label>MASK<select id="avatarMask"><option value="shard">Shard</option><option value="horns">Horns</option><option value="crescent">Crescent</option></select></label>
+          </div>
+          <button type="button" class="avatar-save" id="avatarSave">SAVE LOOK</button>
+          <span class="avatar-saved" id="avatarSaved" aria-live="polite">SAVED ON THIS DEVICE</span>
+        </section>
       </aside>
 
       <section class="arena-column">
